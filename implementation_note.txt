@@ -1,0 +1,14 @@
+Implementation Note:
+
+I built a responsive landing page focusing on simplicity and clarity for rural farmers.
+
+Tech used:
+- HTML
+- CSS
+
+Focus:
+- Clean UI
+- Readability
+- Mobile responsiveness
+
+Given more time, I would improve visuals and add better interactions.
